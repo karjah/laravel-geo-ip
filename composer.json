@@ -1,0 +1,39 @@
+{
+    "$schema": "https://getcomposer.org/schema.json",
+    "name": "karjah/laravel-geo-ip",
+    "description": "Uses ip-api.com to get geolocation information for IP addresses.",
+    "type": "library",
+    "license": "MIT",
+    "keywords": ["laravel", "framework", "ip", "geolocation"],
+    "homepage": "https://github.com/karjah/laravel-geo-ip",
+    "support": {
+        "issues": "https://github.com/karjah/laravel-geo-ip/issues",
+        "source": "https://github.com/karjah/laravel-geo-ip"
+    },
+    "authors": [{
+        "name": "karjah",
+        "role": "Developer",
+        "homepage": "https://github.com/karjah"
+    }],
+    "require": {
+        "php": "^8.4",
+        "laravel/framework": "^12.0|^13.0"
+    },
+
+    "autoload": {
+        "psr-4": {
+            "Karjah\\GeoIp\\": "src/"
+        }
+    },
+    "extra": {
+        "attribution": {
+            "api-name": "ip-api.com",
+            "url": "https://ip-api.com"
+        },
+        "laravel": {
+            "providers": [
+                "Karjah\\GeoIp\\GeoIpServiceProvider"
+            ]
+        }
+    }
+}
